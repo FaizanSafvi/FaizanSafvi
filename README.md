@@ -18,7 +18,7 @@ Motivated Frontend Developer fresher with hands-on experience in HTML, CSS, Java
 - 💡 Interested in UI Development & Modern Frontend  
 - 🧠 Skilled in HTML, CSS, JavaScript, React.js  
 - 📍 Lucknow, Uttar Pradesh, India  
-- 📧 Email: **faizannite07@gmail.com**
+- 📧 Email: **faizanunite07@gmail.com**
 
 ---
 
